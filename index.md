@@ -1,3 +1,6 @@
+<img src="images/AayushHeadShot.jpg" align="right" width="200"
+     alt="Khadka profile photo" style="border-radius: 12px;">
+
 I am a Research Scientist in the Demography and Survey Science org at Meta, where I design and analyze on-platform experiments and large-scale surveys to improve ads experiences, uncover ecosystem-level behavioral dynamics, and inform key monetization decisions using log-scale data. 
 
 My work builds on my expertise in causal inference, data science, and survey science. I collaborate closely with XFN spanning product, engineering, data science, and user experience research teams. More recently, I have been leveraging AI tooling to re-think the research and data science workflows and to build research-relevant products.
