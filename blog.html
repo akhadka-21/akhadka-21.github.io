@@ -1,0 +1,25 @@
+---
+layout: khadka
+view: blog
+title: Blog
+description: Notes and essays by Aayush Khadka.
+permalink: /blog/
+---
+<div class="ak-heading">
+  <h1>Blog</h1>
+  <p>Notes and essays by Aayush Khadka</p>
+</div>
+{% for post in site.posts %}
+<article class="ak-row ak-entry">
+  <div class="ak-meta">
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+    {% if post.topic %}<span class="ak-topic">{{ post.topic | escape }}</span>{% endif %}
+  </div>
+  <div>
+    <h2><a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }} <span aria-hidden="true">→</span></a></h2>
+    <p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncatewords: 38 | escape }}</p>
+  </div>
+</article>
+{% else %}
+<p class="ak-empty">No posts yet.</p>
+{% endfor %}
