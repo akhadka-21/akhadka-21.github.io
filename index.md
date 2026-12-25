@@ -46,7 +46,7 @@ permalink: /
 <section class="ak-row" id="research" aria-labelledby="ak-research">
   <h2 id="ak-research">Current</h2>
   <div>
-    <p>At Meta, I lead end-to-end research that provides actionable product and policy recommendations, largely related to the company’s monetization priorities. During my time here, I have designed and analyzed on-platform experiments, applied quasi-experimental and observational causal inference methods to production and behavioral log data, fielded original on-platform survey experiments, and worked on developing and validating novel constructs.</p>
+    <p>I am currently a Research Scientist in the Demography and Survey Science team at Meta. Here, I lead end-to-end research that provides actionable product and policy recommendations, largely related to the company’s monetization priorities. I have designed and analyzed on-platform experiments, applied quasi-experimental and observational causal inference methods to production and behavioral log data, fielded original on-platform survey experiments, and worked on developing and validating novel constructs.</p>
   </div>
 </section>
 <section class="ak-row" id="background" aria-labelledby="ak-background">
