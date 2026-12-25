@@ -30,7 +30,7 @@ permalink: /
       <img src="images/AayushHeadShot.jpg" alt="Aayush Khadka" />
     </div>
   </div>
-  <p class="ak-lead">I design experiments and large-scale surveys to understand how people experience ads on Meta’s platforms.</p>
+  <p class="ak-lead">I am a computational social scientist specializing in causal inference methods and with over 10 years of experience studying topics at the intersection of human behavior, product policy, and societal impact.</p>
   <nav class="ak-links" aria-label="CV and profiles">
     <a class="ak-cv" href="docs/Khadka_CV_March2026.pdf">
       <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
@@ -44,16 +44,15 @@ permalink: /
   </nav>
 </div>
 <section class="ak-row" id="research" aria-labelledby="ak-research">
-  <h2 id="ak-research">Research</h2>
+  <h2 id="ak-research">Current</h2>
   <div>
-    <p>On Meta’s Demography and Survey Science team, I study how changes to ads affect people’s behavior. I apply causal inference methods to survey responses and data on how people use our platforms.</p>
-    <p>I work with product managers, engineers, data scientists, and user experience researchers to improve ads and guide decisions about monetization. I also build AI tools for research and data analysis.</p>
+    <p>At Meta, I lead end-to-end research that provides actionable product and policy recommendations, largely related to the company’s monetization priorities. During my time here, I have designed and analyzed on-platform experiments, applied quasi-experimental and observational causal inference methods to production and behavioral log data, fielded original on-platform survey experiments, and worked on developing and validating novel constructs.</p>
   </div>
 </section>
 <section class="ak-row" id="background" aria-labelledby="ak-background">
-  <h2 id="ak-background">Background</h2>
+  <h2 id="ak-background">Prior</h2>
   <div>
-    <p>I joined Meta after working as a postdoctoral scholar at the University of California, San Francisco. Before graduate school, I was an economic researcher at the Economic Policy Research Institute in Cape Town, South Africa.</p>
+    <p>Prior to my current role at Meta, I spent around 9 years in academia studying how policies and complex environments impact human health, wellbeing, decision making, and other societal outcomes. I also worked as a researcher at the Economic Policy Research Institute in Cape Town, South Africa, where I led evaluations of how cash transfers affected poverty and inequality outcomes in the country.</p>
   </div>
 </section>
 <section class="ak-row" id="education" aria-labelledby="ak-education">
@@ -61,10 +60,10 @@ permalink: /
   <dl>
     <dt>Ph.D. in Population Health Sciences</dt>
     <dd>Harvard University</dd>
-    <dd class="ak-focus">I specialized in health economics, econometrics, and methods for causal inference in epidemiology.</dd>
+    <dd class="ak-focus">I specialized in health economics, econometrics, and epidemiologic causal inference methods.</dd>
     <dt>M.Sc. in Global Health and Population</dt>
     <dd>Harvard T.H. Chan School of Public Health</dd>
-    <dt>B.A. in Political Science and Mathematics</dt>
+    <dt>B.A. in Political Science (Honors) and Mathematics</dt>
     <dd>Williams College</dd>
   </dl>
 </section>
