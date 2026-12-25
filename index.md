@@ -52,7 +52,7 @@ permalink: /
 <section class="ak-row" id="background" aria-labelledby="ak-background">
   <h2 id="ak-background">Prior</h2>
   <div>
-    <p>Prior to my current role at Meta, I spent around 9 years in academia studying how policies and complex environments impact human health, wellbeing, decision making, and other societal outcomes. I also worked as a researcher at the Economic Policy Research Institute in Cape Town, South Africa, where I led evaluations of how cash transfers affected poverty and inequality outcomes in the country.</p>
+    <p>I spent around 9 years in academia studying how policies and complex environments impact human health, wellbeing, decision making, and other societal outcomes. I also worked as a researcher at the Economic Policy Research Institute in Cape Town, South Africa, where I led evaluations of how cash transfers affected poverty and inequality outcomes in the country.</p>
   </div>
 </section>
 <section class="ak-row" id="education" aria-labelledby="ak-education">
