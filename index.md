@@ -30,7 +30,7 @@ permalink: /
       <img src="images/AayushHeadShot.jpg" alt="Aayush Khadka" />
     </div>
   </div>
-  <p class="ak-lead">I am a computational social scientist specializing in causal inference methods and with over 10 years of experience studying topics at the intersection of human behavior, product policy, and societal impact.</p>
+  <p class="ak-lead">I am a computational social scientist with over 10 years of experience applying causal inference methods to study topics at the intersection of human behavior, product policy, and societal impact.</p>
   <nav class="ak-links" aria-label="CV and profiles">
     <a class="ak-cv" href="docs/Khadka_CV_March2026.pdf">
       <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
